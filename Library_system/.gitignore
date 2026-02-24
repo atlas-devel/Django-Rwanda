@@ -1,0 +1,22 @@
+# Ignore virtual environment
+bin/
+lib/
+lib64/
+include/
+pyvenv.cfg
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore installed packages
+*.egg-info/
+*.dist-info/
+site-packages/
+
+# Allow source code
+!src/
+!src/**
+
+# Allow .gitignore itself
+!.gitignore
